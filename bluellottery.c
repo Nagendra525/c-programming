@@ -1,0 +1,33 @@
+ #include<stdio.h>
+void main()
+{
+    int a,b,c;
+    printf("enter the value in a:");
+    scanf("%d",&a);
+    printf("enter the value in b:");
+    scanf("%d",&b);
+    printf("enter the value in c:");
+    scanf("%d",&c);
+    int ab=a+b;
+    int bc=b+c;
+    int ac=a+c;
+    if(ab==10||bc==10||ac==10)
+    {
+        printf("10");
+    }
+    else if (a>10||b>10||c>10)
+    {
+        printf("5");
+    }
+    else
+    {
+        printf("0");
+    }
+}
+
+output:
+enter the value in a:7
+enter the value in b:0
+enter the value in c:9
+0
+
